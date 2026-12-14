@@ -1,0 +1,6 @@
+interface:
+  display_name: "土壤氮循环"
+  short_description: "诊断氮循环过程、核对氮收支，并解释监测实验结果与不确定性"
+  default_prompt: "使用 $soil-nitrogen-cycle 分析这个问题，并说明系统边界、单位、证据和不确定性。"
+policy:
+  allow_implicit_invocation: true
