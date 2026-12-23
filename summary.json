@@ -1,0 +1,59 @@
+{
+  "n": 72,
+  "blocks": 6,
+  "varieties": 3,
+  "nitrogen_levels": [
+    0.0,
+    0.2,
+    0.4,
+    0.6
+  ],
+  "summary": [
+    {
+      "nitrogen": 0.0,
+      "mean": 79.38888888888889,
+      "block_sd": 16.039419034458916,
+      "ci_low": 62.55655091090172,
+      "ci_high": 96.22122686687605
+    },
+    {
+      "nitrogen": 0.2,
+      "mean": 98.88888888888889,
+      "block_sd": 17.187420033484006,
+      "ci_low": 80.85179774788861,
+      "ci_high": 116.92598002988916
+    },
+    {
+      "nitrogen": 0.4,
+      "mean": 114.22222222222223,
+      "block_sd": 15.934123643812244,
+      "ci_low": 97.50038497989645,
+      "ci_high": 130.944059464548
+    },
+    {
+      "nitrogen": 0.6,
+      "mean": 123.38888888888889,
+      "block_sd": 19.261264140660558,
+      "ci_low": 103.17543183022927,
+      "ci_high": 143.60234594754849
+    }
+  ],
+  "contrast": {
+    "mean_difference": 44.0,
+    "ci_low": 32.75149452988167,
+    "ci_high": 55.24850547011833,
+    "percent_change": 55.42337298810357,
+    "block_differences": {
+      "I": 46.0,
+      "II": 55.33333333333333,
+      "III": 29.66666666666667,
+      "IV": 54.66666666666667,
+      "V": 45.33333333333334,
+      "VI": 33.0
+    }
+  },
+  "sha256": "3e90a61baf60b29f6a618eef5e50773f992d8d8239537f61fc6288b1255d86e6",
+  "source": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/MASS/oats.csv",
+  "generated_utc": "2026-12-23T13:44:01.151818+00:00",
+  "method": "Average varieties within each block; paired high-vs-zero contrast across six blocks; t interval df=5."
+}
